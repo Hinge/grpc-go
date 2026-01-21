@@ -25,12 +25,12 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/internal/xds/matcher"
-	"google.golang.org/grpc/xds/internal"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource/version"
+	"github.com/Hinge/grpc-go/internal/pretty"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/internal/xds/bootstrap"
+	"github.com/Hinge/grpc-go/internal/xds/matcher"
+	"github.com/Hinge/grpc-go/xds/internal"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource/version"
 
 	v3clusterpb "github.com/envoyproxy/go-control-plane/envoy/config/cluster/v3"
 	v3corepb "github.com/envoyproxy/go-control-plane/envoy/config/core/v3"

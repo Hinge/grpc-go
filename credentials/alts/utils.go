@@ -23,9 +23,9 @@ import (
 	"errors"
 	"strings"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/peer"
+	"github.com/Hinge/grpc-go/status"
 )
 
 // AuthInfoFromContext extracts the alts.AuthInfo object from the given context,

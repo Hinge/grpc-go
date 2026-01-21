@@ -22,9 +22,9 @@ import (
 	"fmt"
 	"testing"
 
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource/version"
+	"github.com/Hinge/grpc-go/internal/xds/bootstrap"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource/version"
 )
 
 // BuildResourceName returns the resource name in the format of an xdstp://

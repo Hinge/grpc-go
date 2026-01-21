@@ -26,10 +26,10 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	"google.golang.org/grpc/xds/internal/xdsclient"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource/version"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource/version"
 
 	v3routepb "github.com/envoyproxy/go-control-plane/envoy/config/route/v3"
 	v3discoverypb "github.com/envoyproxy/go-control-plane/envoy/service/discovery/v3"

@@ -32,9 +32,9 @@ import (
 	"time"
 
 	epb "google.golang.org/genproto/googleapis/rpc/errdetails"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/status"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/protoadapt"
 	"google.golang.org/protobuf/types/known/durationpb"

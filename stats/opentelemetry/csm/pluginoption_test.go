@@ -27,10 +27,10 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/testutils/xds/bootstrap"
-	"google.golang.org/grpc/metadata"
+	"github.com/Hinge/grpc-go/internal/envconfig"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/bootstrap"
+	"github.com/Hinge/grpc-go/metadata"
 
 	"github.com/google/go-cmp/cmp"
 	"go.opentelemetry.io/otel/attribute"

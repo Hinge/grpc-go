@@ -26,10 +26,10 @@ import (
 	"log"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	ecpb "google.golang.org/grpc/examples/features/proto/echo"
-	hwpb "google.golang.org/grpc/examples/helloworld/helloworld"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	ecpb "github.com/Hinge/grpc-go/examples/features/proto/echo"
+	hwpb "github.com/Hinge/grpc-go/examples/helloworld/helloworld"
 )
 
 var addr = flag.String("addr", "localhost:50051", "the address to connect to")

@@ -25,11 +25,11 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/internal/transport"
+	"github.com/Hinge/grpc-go/status"
 )
 
 const goroutineCount = 5

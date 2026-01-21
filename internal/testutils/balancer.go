@@ -24,10 +24,10 @@ import (
 	"fmt"
 	"testing"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/resolver"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/internal/grpcsync"
+	"github.com/Hinge/grpc-go/resolver"
 )
 
 // TestSubConn implements the SubConn interface, to be used in tests.

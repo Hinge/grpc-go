@@ -25,12 +25,12 @@ import (
 	"sync"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/interop"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/stats"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/interop"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	"github.com/Hinge/grpc-go/peer"
+	"github.com/Hinge/grpc-go/stats"
 )
 
 // TestPeerForClientStatsHandler configures a stats handler that

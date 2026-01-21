@@ -21,10 +21,10 @@ package health_test
 import (
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/health"
-	healthgrpc "google.golang.org/grpc/health/grpc_health_v1"
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/health"
+	healthgrpc "github.com/Hinge/grpc-go/health/grpc_health_v1"
+	"github.com/Hinge/grpc-go/internal/grpctest"
 )
 
 type s struct {

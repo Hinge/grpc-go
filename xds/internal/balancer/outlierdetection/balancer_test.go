@@ -31,17 +31,17 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/balancer/stub"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/grpctest"
-	iserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
-	"google.golang.org/grpc/xds/internal/balancer/clusterimpl"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/internal/balancer/stub"
+	"github.com/Hinge/grpc-go/internal/channelz"
+	"github.com/Hinge/grpc-go/internal/grpcsync"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	iserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/serviceconfig"
+	"github.com/Hinge/grpc-go/xds/internal/balancer/clusterimpl"
 )
 
 var (

@@ -29,11 +29,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	iresolver "google.golang.org/grpc/internal/resolver"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/xds/internal/httpfilter"
+	"github.com/Hinge/grpc-go/codes"
+	iresolver "github.com/Hinge/grpc-go/internal/resolver"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/status"
+	"github.com/Hinge/grpc-go/xds/internal/httpfilter"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/anypb"
 

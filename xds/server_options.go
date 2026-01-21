@@ -21,8 +21,8 @@ package xds
 import (
 	"net"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/connectivity"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/connectivity"
 )
 
 type serverOptions struct {

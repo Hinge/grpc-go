@@ -27,14 +27,14 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/credentials/insecure"
-	xdscreds "google.golang.org/grpc/credentials/xds"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/testutils/xds/bootstrap"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	"google.golang.org/grpc/xds"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	xdscreds "github.com/Hinge/grpc-go/credentials/xds"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/bootstrap"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	"github.com/Hinge/grpc-go/xds"
 	"google.golang.org/protobuf/types/known/wrapperspb"
 
 	v3corepb "github.com/envoyproxy/go-control-plane/envoy/config/core/v3"
@@ -43,8 +43,8 @@ import (
 	v3httppb "github.com/envoyproxy/go-control-plane/envoy/extensions/filters/network/http_connection_manager/v3"
 	v3tlspb "github.com/envoyproxy/go-control-plane/envoy/extensions/transport_sockets/tls/v3"
 	v3discoverypb "github.com/envoyproxy/go-control-plane/envoy/service/discovery/v3"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
 )
 
 // Tests the case where the bootstrap configuration contains no certificate

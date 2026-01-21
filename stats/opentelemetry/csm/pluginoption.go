@@ -26,10 +26,10 @@ import (
 	"os"
 	"strings"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/stats/opentelemetry/internal"
+	"github.com/Hinge/grpc-go/grpclog"
+	"github.com/Hinge/grpc-go/internal/xds/bootstrap"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/stats/opentelemetry/internal"
 
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/structpb"

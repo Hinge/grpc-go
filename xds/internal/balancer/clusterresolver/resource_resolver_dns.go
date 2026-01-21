@@ -23,10 +23,10 @@ import (
 	"net/url"
 	"sync"
 
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/internal/grpclog"
+	"github.com/Hinge/grpc-go/internal/pretty"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 var (

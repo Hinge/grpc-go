@@ -26,14 +26,14 @@ import (
 	"strings"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
-	"google.golang.org/grpc/testdata"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/tls/certprovider"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/stubserver"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
+	"github.com/Hinge/grpc-go/testdata"
 )
 
 type s struct {

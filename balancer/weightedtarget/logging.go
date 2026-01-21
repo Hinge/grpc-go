@@ -21,8 +21,8 @@ package weightedtarget
 import (
 	"fmt"
 
-	"google.golang.org/grpc/grpclog"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
+	"github.com/Hinge/grpc-go/grpclog"
+	internalgrpclog "github.com/Hinge/grpc-go/internal/grpclog"
 )
 
 const prefix = "[weighted-target-lb %p] "

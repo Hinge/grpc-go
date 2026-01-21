@@ -25,12 +25,12 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/roundrobin"
-	iserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/xds/bootstrap"
-	"google.golang.org/grpc/xds/internal/balancer/outlierdetection"
-	"google.golang.org/grpc/xds/internal/balancer/ringhash"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/balancer/roundrobin"
+	iserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/internal/xds/bootstrap"
+	"github.com/Hinge/grpc-go/xds/internal/balancer/outlierdetection"
+	"github.com/Hinge/grpc-go/xds/internal/balancer/ringhash"
 )
 
 func TestDiscoveryMechanismTypeMarshalJSON(t *testing.T) {

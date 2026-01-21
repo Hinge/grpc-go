@@ -25,19 +25,19 @@ import (
 	"strconv"
 	"testing"
 
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	xdsinternal "google.golang.org/grpc/xds/internal"
-	"google.golang.org/grpc/xds/internal/xdsclient"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource/version"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/internal"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	xdsinternal "github.com/Hinge/grpc-go/xds/internal"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource/version"
 
 	v3listenerpb "github.com/envoyproxy/go-control-plane/envoy/config/listener/v3"
 	v3routepb "github.com/envoyproxy/go-control-plane/envoy/config/route/v3"
 
-	_ "google.golang.org/grpc/xds/internal/httpfilter/router" // Register the router filter
+	_ "github.com/Hinge/grpc-go/xds/internal/httpfilter/router" // Register the router filter
 )
 
 type verifyMode struct {

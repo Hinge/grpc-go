@@ -24,11 +24,11 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/uuid"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	"google.golang.org/grpc/internal/testutils/xds/fakeserver"
-	"google.golang.org/grpc/status"
-	xdstestutils "google.golang.org/grpc/xds/internal/testutils"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/fakeserver"
+	"github.com/Hinge/grpc-go/status"
+	xdstestutils "github.com/Hinge/grpc-go/xds/internal/testutils"
 	"google.golang.org/protobuf/testing/protocmp"
 
 	v3endpointpb "github.com/envoyproxy/go-control-plane/envoy/config/endpoint/v3"

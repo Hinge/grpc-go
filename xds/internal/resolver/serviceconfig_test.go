@@ -25,13 +25,13 @@ import (
 
 	xxhash "github.com/cespare/xxhash/v2"
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/grpcutil"
-	iresolver "google.golang.org/grpc/internal/resolver"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/metadata"
-	_ "google.golang.org/grpc/xds/internal/balancer/cdsbalancer" // To parse LB config
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/grpcutil"
+	iresolver "github.com/Hinge/grpc-go/internal/resolver"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/metadata"
+	_ "github.com/Hinge/grpc-go/xds/internal/balancer/cdsbalancer" // To parse LB config
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource"
 )
 
 type s struct {

@@ -25,4 +25,5 @@ require (
 	github.com/golang/protobuf v1.5.4 // indirect
 	golang.org/x/text v0.15.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20240528184218-531527333157 // indirect
+	google.golang.org/grpc v1.64.0 // indirect
 )

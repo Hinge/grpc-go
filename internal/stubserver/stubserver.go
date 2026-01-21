@@ -17,7 +17,7 @@
  */
 
 // Package stubserver is a stubbable implementation of
-// google.golang.org/grpc/interop/grpc_testing for testing purposes.
+// github.com/Hinge/grpc-go/interop/grpc_testing for testing purposes.
 package stubserver
 
 import (
@@ -28,15 +28,15 @@ import (
 	"time"
 
 	"golang.org/x/net/http2"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/manual"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/resolver/manual"
+	"github.com/Hinge/grpc-go/serviceconfig"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
 )
 
 // StubServer is a server that is easy to customize within individual test

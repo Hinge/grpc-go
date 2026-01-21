@@ -26,12 +26,12 @@ import (
 	"log"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	pb "google.golang.org/grpc/examples/features/proto/echo"
-	_ "google.golang.org/grpc/health"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/resolver/manual"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	pb "github.com/Hinge/grpc-go/examples/features/proto/echo"
+	_ "github.com/Hinge/grpc-go/health"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/resolver/manual"
 )
 
 var serviceConfig = `{

@@ -25,12 +25,12 @@ import (
 	"flag"
 	"strings"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/alts"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/testutils/fakegrpclb"
-	"google.golang.org/grpc/testdata"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/credentials/alts"
+	"github.com/Hinge/grpc-go/grpclog"
+	"github.com/Hinge/grpc-go/internal/testutils/fakegrpclb"
+	"github.com/Hinge/grpc-go/testdata"
 )
 
 var (

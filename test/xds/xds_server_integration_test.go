@@ -26,17 +26,17 @@ import (
 	"strconv"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials/insecure"
-	xdscreds "google.golang.org/grpc/credentials/xds"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/xds"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	xdscreds "github.com/Hinge/grpc-go/credentials/xds"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	"github.com/Hinge/grpc-go/status"
+	"github.com/Hinge/grpc-go/xds"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
 )
 
 type testService struct {

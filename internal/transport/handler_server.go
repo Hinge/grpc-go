@@ -36,14 +36,14 @@ import (
 	"time"
 
 	"golang.org/x/net/http2"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/grpcutil"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/internal/grpclog"
+	"github.com/Hinge/grpc-go/internal/grpcutil"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/peer"
+	"github.com/Hinge/grpc-go/stats"
+	"github.com/Hinge/grpc-go/status"
 	"google.golang.org/protobuf/proto"
 )
 

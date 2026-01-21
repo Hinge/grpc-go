@@ -26,17 +26,17 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/stubserver"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/status"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/protoadapt"
 
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
 )
 
 const defaultTestTimeout = 10 * time.Second

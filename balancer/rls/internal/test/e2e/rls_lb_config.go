@@ -22,10 +22,10 @@ import (
 	"errors"
 	"fmt"
 
-	"google.golang.org/grpc/balancer"
-	rlspb "google.golang.org/grpc/internal/proto/grpc_lookup_v1"
-	internalserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	rlspb "github.com/Hinge/grpc-go/internal/proto/grpc_lookup_v1"
+	internalserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/serviceconfig"
 
 	"google.golang.org/protobuf/encoding/protojson"
 )

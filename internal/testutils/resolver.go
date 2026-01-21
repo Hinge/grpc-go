@@ -19,10 +19,10 @@
 package testutils
 
 import (
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/internal"
+	"github.com/Hinge/grpc-go/internal/pretty"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 // Logger wraps the logging methods from testing.T.

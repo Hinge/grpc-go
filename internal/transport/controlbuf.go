@@ -30,9 +30,9 @@ import (
 
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/hpack"
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/grpcutil"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/internal/grpclog"
+	"github.com/Hinge/grpc-go/internal/grpcutil"
+	"github.com/Hinge/grpc-go/status"
 )
 
 var updateHeaderTblSize = func(e *hpack.Encoder, v uint32) {

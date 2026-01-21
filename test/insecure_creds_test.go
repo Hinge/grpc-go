@@ -24,16 +24,16 @@ import (
 	"strings"
 	"testing"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/stubserver"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/internal/stubserver"
+	"github.com/Hinge/grpc-go/peer"
+	"github.com/Hinge/grpc-go/status"
 
-	testgrpc "google.golang.org/grpc/interop/grpc_testing"
-	testpb "google.golang.org/grpc/interop/grpc_testing"
+	testgrpc "github.com/Hinge/grpc-go/interop/grpc_testing"
+	testpb "github.com/Hinge/grpc-go/interop/grpc_testing"
 )
 
 // testLegacyPerRPCCredentials is a PerRPCCredentials that has yet incorporated security level.

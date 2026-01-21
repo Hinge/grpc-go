@@ -21,11 +21,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc"
-	istats "google.golang.org/grpc/internal/stats"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go"
+	istats "github.com/Hinge/grpc-go/internal/stats"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/stats"
+	"github.com/Hinge/grpc-go/status"
 
 	otelattribute "go.opentelemetry.io/otel/attribute"
 	otelmetric "go.opentelemetry.io/otel/metric"

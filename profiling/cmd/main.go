@@ -23,8 +23,8 @@ package main
 import (
 	"os"
 
-	"google.golang.org/grpc/grpclog"
-	ppb "google.golang.org/grpc/profiling/proto"
+	"github.com/Hinge/grpc-go/grpclog"
+	ppb "github.com/Hinge/grpc-go/profiling/proto"
 )
 
 var logger = grpclog.Component("profiling")

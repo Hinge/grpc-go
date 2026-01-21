@@ -24,9 +24,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/grpcsync"
-	"google.golang.org/grpc/internal/xds/bootstrap"
+	"github.com/Hinge/grpc-go/internal/envconfig"
+	"github.com/Hinge/grpc-go/internal/grpcsync"
+	"github.com/Hinge/grpc-go/internal/xds/bootstrap"
 )
 
 const (

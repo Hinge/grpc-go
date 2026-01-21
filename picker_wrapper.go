@@ -24,13 +24,13 @@ import (
 	"io"
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/internal/channelz"
-	istatus "google.golang.org/grpc/internal/status"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/internal/channelz"
+	istatus "github.com/Hinge/grpc-go/internal/status"
+	"github.com/Hinge/grpc-go/internal/transport"
+	"github.com/Hinge/grpc-go/stats"
+	"github.com/Hinge/grpc-go/status"
 )
 
 // pickerGeneration stores a picker and a channel used to signal that a picker

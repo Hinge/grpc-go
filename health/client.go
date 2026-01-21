@@ -24,13 +24,13 @@ import (
 	"io"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	healthpb "google.golang.org/grpc/health/grpc_health_v1"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/backoff"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/connectivity"
+	healthpb "github.com/Hinge/grpc-go/health/grpc_health_v1"
+	"github.com/Hinge/grpc-go/internal"
+	"github.com/Hinge/grpc-go/internal/backoff"
+	"github.com/Hinge/grpc-go/status"
 )
 
 var (

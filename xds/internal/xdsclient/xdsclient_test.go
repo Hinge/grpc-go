@@ -21,7 +21,7 @@ package xdsclient_test
 import (
 	"testing"
 
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/grpctest"
 )
 
 type s struct {

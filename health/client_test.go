@@ -25,7 +25,7 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/connectivity"
+	"github.com/Hinge/grpc-go/connectivity"
 )
 
 const defaultTestTimeout = 10 * time.Second

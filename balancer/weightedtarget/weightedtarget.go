@@ -26,15 +26,15 @@ import (
 	"fmt"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/weightedtarget/weightedaggregator"
-	"google.golang.org/grpc/internal/balancergroup"
-	"google.golang.org/grpc/internal/grpclog"
-	"google.golang.org/grpc/internal/hierarchy"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/internal/wrr"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/balancer/weightedtarget/weightedaggregator"
+	"github.com/Hinge/grpc-go/internal/balancergroup"
+	"github.com/Hinge/grpc-go/internal/grpclog"
+	"github.com/Hinge/grpc-go/internal/hierarchy"
+	"github.com/Hinge/grpc-go/internal/pretty"
+	"github.com/Hinge/grpc-go/internal/wrr"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 // Name is the name of the weighted_target balancer.

@@ -28,12 +28,12 @@ import (
 	"os"
 	"strings"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/internal/envconfig"
-	"google.golang.org/grpc/internal/pretty"
-	"google.golang.org/grpc/xds/bootstrap"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/tls/certprovider"
+	"github.com/Hinge/grpc-go/internal"
+	"github.com/Hinge/grpc-go/internal/envconfig"
+	"github.com/Hinge/grpc-go/internal/pretty"
+	"github.com/Hinge/grpc-go/xds/bootstrap"
 	"google.golang.org/protobuf/encoding/protojson"
 
 	v3corepb "github.com/envoyproxy/go-control-plane/envoy/config/core/v3"

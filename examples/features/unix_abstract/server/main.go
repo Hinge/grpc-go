@@ -30,9 +30,9 @@ import (
 	"log"
 	"net"
 
-	"google.golang.org/grpc"
+	"github.com/Hinge/grpc-go"
 
-	pb "google.golang.org/grpc/examples/features/proto/echo"
+	pb "github.com/Hinge/grpc-go/examples/features/proto/echo"
 )
 
 var (

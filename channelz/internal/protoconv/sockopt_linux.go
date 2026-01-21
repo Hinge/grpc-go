@@ -21,10 +21,10 @@ package protoconv
 import (
 	"time"
 
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/channelz"
+	"github.com/Hinge/grpc-go/grpclog"
+	"github.com/Hinge/grpc-go/internal/channelz"
 
-	channelzpb "google.golang.org/grpc/channelz/grpc_channelz_v1"
+	channelzpb "github.com/Hinge/grpc-go/channelz/grpc_channelz_v1"
 	"google.golang.org/protobuf/types/known/anypb"
 	"google.golang.org/protobuf/types/known/durationpb"
 )

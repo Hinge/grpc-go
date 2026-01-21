@@ -27,10 +27,10 @@ import (
 	"net/url"
 	"strings"
 
-	"google.golang.org/grpc/attributes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/attributes"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/internal"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 var (

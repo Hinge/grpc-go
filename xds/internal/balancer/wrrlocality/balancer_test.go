@@ -27,16 +27,16 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/roundrobin"
-	"google.golang.org/grpc/balancer/weightedtarget"
-	"google.golang.org/grpc/internal/balancer/stub"
-	"google.golang.org/grpc/internal/grpctest"
-	internalserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/serviceconfig"
-	"google.golang.org/grpc/xds/internal"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/balancer/roundrobin"
+	"github.com/Hinge/grpc-go/balancer/weightedtarget"
+	"github.com/Hinge/grpc-go/internal/balancer/stub"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	internalserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/serviceconfig"
+	"github.com/Hinge/grpc-go/xds/internal"
 )
 
 const (

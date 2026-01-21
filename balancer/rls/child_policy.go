@@ -23,10 +23,10 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/connectivity"
-	internalgrpclog "google.golang.org/grpc/internal/grpclog"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/balancer/base"
+	"github.com/Hinge/grpc-go/connectivity"
+	internalgrpclog "github.com/Hinge/grpc-go/internal/grpclog"
 )
 
 // childPolicyWrapper is a reference counted wrapper around a child policy.

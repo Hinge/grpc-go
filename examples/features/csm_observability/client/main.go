@@ -26,12 +26,12 @@ import (
 	"net/http"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/examples/features/proto/echo"
-	"google.golang.org/grpc/stats/opentelemetry"
-	"google.golang.org/grpc/stats/opentelemetry/csm"
-	_ "google.golang.org/grpc/xds" // To install the xds resolvers and balancers.
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/examples/features/proto/echo"
+	"github.com/Hinge/grpc-go/stats/opentelemetry"
+	"github.com/Hinge/grpc-go/stats/opentelemetry/csm"
+	_ "github.com/Hinge/grpc-go/xds" // To install the xds resolvers and balancers.
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	"go.opentelemetry.io/otel/exporters/prometheus"

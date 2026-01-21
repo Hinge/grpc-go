@@ -19,8 +19,8 @@
 package weightedroundrobin
 
 import (
-	iserviceconfig "google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/serviceconfig"
+	iserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 type lbConfig struct {

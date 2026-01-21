@@ -24,12 +24,12 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"google.golang.org/grpc/internal/testutils"
-	testbootstrap "google.golang.org/grpc/internal/testutils/xds/bootstrap"
-	"google.golang.org/grpc/internal/testutils/xds/e2e"
-	xdstestutils "google.golang.org/grpc/xds/internal/testutils"
-	"google.golang.org/grpc/xds/internal/xdsclient"
-	"google.golang.org/grpc/xds/internal/xdsclient/xdsresource"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	testbootstrap "github.com/Hinge/grpc-go/internal/testutils/xds/bootstrap"
+	"github.com/Hinge/grpc-go/internal/testutils/xds/e2e"
+	xdstestutils "github.com/Hinge/grpc-go/xds/internal/testutils"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient/xdsresource"
 
 	v3clusterpb "github.com/envoyproxy/go-control-plane/envoy/config/cluster/v3"
 )

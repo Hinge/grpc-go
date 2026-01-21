@@ -22,10 +22,10 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"google.golang.org/grpc/balancer"
-	_ "google.golang.org/grpc/balancer/grpclb"
-	"google.golang.org/grpc/balancer/roundrobin"
-	internalserviceconfig "google.golang.org/grpc/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	_ "github.com/Hinge/grpc-go/balancer/grpclb"
+	"github.com/Hinge/grpc-go/balancer/roundrobin"
+	internalserviceconfig "github.com/Hinge/grpc-go/internal/serviceconfig"
 )
 
 const (

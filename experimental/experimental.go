@@ -26,8 +26,8 @@
 package experimental
 
 import (
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/internal"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/internal"
 )
 
 // WithRecvBufferPool returns a grpc.DialOption that configures the use of

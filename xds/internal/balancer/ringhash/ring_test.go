@@ -24,8 +24,8 @@ import (
 	"testing"
 
 	xxhash "github.com/cespare/xxhash/v2"
-	"google.golang.org/grpc/balancer/weightedroundrobin"
-	"google.golang.org/grpc/resolver"
+	"github.com/Hinge/grpc-go/balancer/weightedroundrobin"
+	"github.com/Hinge/grpc-go/resolver"
 )
 
 var testAddrs []resolver.Address

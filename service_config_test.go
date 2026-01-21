@@ -25,9 +25,9 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/internal/balancer/gracefulswitch"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/internal/balancer/gracefulswitch"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 type parseTestCase struct {

@@ -17,7 +17,7 @@
 
 package xdsclient
 
-import "google.golang.org/grpc/resolver"
+import "github.com/Hinge/grpc-go/resolver"
 
 type clientKeyType string
 

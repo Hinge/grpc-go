@@ -24,17 +24,17 @@ import (
 	"net/url"
 	"time"
 
-	"google.golang.org/grpc/backoff"
-	"google.golang.org/grpc/channelz"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal"
-	internalbackoff "google.golang.org/grpc/internal/backoff"
-	"google.golang.org/grpc/internal/binarylog"
-	"google.golang.org/grpc/internal/transport"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/stats"
+	"github.com/Hinge/grpc-go/backoff"
+	"github.com/Hinge/grpc-go/channelz"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/internal"
+	internalbackoff "github.com/Hinge/grpc-go/internal/backoff"
+	"github.com/Hinge/grpc-go/internal/binarylog"
+	"github.com/Hinge/grpc-go/internal/transport"
+	"github.com/Hinge/grpc-go/keepalive"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/stats"
 )
 
 const (

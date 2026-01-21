@@ -21,7 +21,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"google.golang.org/grpc/credentials"
+	"github.com/Hinge/grpc-go/credentials"
 )
 
 const testCredsBuilderName = "test_creds"

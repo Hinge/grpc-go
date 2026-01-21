@@ -19,7 +19,7 @@
 package testutils
 
 import (
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/status"
 	"google.golang.org/protobuf/proto"
 )
 

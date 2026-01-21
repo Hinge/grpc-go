@@ -23,7 +23,7 @@ import (
 	"fmt"
 	"testing"
 
-	"google.golang.org/grpc/credentials"
+	"github.com/Hinge/grpc-go/credentials"
 )
 
 // A struct that implements AuthInfo interface and implements CommonAuthInfo() method.

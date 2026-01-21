@@ -39,7 +39,7 @@ import (
 	math "math"
 
 	proto "github.com/golang/protobuf/proto"
-	grpc "google.golang.org/grpc"
+	grpc "github.com/Hinge/grpc-go"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.

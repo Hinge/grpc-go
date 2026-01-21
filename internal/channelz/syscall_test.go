@@ -27,8 +27,8 @@ import (
 	"testing"
 
 	"golang.org/x/sys/unix"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/channelz"
+	"github.com/Hinge/grpc-go/internal/grpctest"
 )
 
 type s struct {

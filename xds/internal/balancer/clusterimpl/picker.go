@@ -20,13 +20,13 @@ package clusterimpl
 
 import (
 	v3orcapb "github.com/cncf/xds/go/xds/data/orca/v3"
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/connectivity"
-	"google.golang.org/grpc/internal/stats"
-	"google.golang.org/grpc/internal/wrr"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/xds/internal/xdsclient"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/connectivity"
+	"github.com/Hinge/grpc-go/internal/stats"
+	"github.com/Hinge/grpc-go/internal/wrr"
+	"github.com/Hinge/grpc-go/status"
+	"github.com/Hinge/grpc-go/xds/internal/xdsclient"
 )
 
 // NewRandomWRR is used when calculating drops. It's exported so that tests can

@@ -22,7 +22,7 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/grpc/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/grpctest"
 )
 
 type s struct {

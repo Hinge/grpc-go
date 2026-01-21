@@ -33,16 +33,16 @@ import (
 	"sync/atomic"
 	"time"
 
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/internal/channelz"
-	"google.golang.org/grpc/keepalive"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/peer"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/stats"
-	"google.golang.org/grpc/status"
-	"google.golang.org/grpc/tap"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/internal/channelz"
+	"github.com/Hinge/grpc-go/keepalive"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/peer"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/stats"
+	"github.com/Hinge/grpc-go/status"
+	"github.com/Hinge/grpc-go/tap"
 )
 
 const logLevel = 2

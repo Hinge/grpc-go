@@ -26,8 +26,8 @@ import (
 	"path"
 	"testing"
 
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/testdata"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/testdata"
 )
 
 const (

@@ -25,10 +25,10 @@ import (
 	"math/rand"
 	"sync/atomic"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/balancer/base"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/balancer/base"
+	"github.com/Hinge/grpc-go/grpclog"
+	"github.com/Hinge/grpc-go/serviceconfig"
 )
 
 // randuint32 is a global to stub out in tests.

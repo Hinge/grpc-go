@@ -24,10 +24,10 @@ import (
 	"fmt"
 	"time"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/grpclog"
-	externalserviceconfig "google.golang.org/grpc/serviceconfig"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/codes"
+	"github.com/Hinge/grpc-go/grpclog"
+	externalserviceconfig "github.com/Hinge/grpc-go/serviceconfig"
 )
 
 var logger = grpclog.Component("core")

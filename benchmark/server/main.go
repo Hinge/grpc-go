@@ -39,10 +39,10 @@ import (
 	"runtime/pprof"
 	"time"
 
-	"google.golang.org/grpc"
-	"google.golang.org/grpc/benchmark"
-	"google.golang.org/grpc/grpclog"
-	"google.golang.org/grpc/internal/syscall"
+	"github.com/Hinge/grpc-go"
+	"github.com/Hinge/grpc-go/benchmark"
+	"github.com/Hinge/grpc-go/grpclog"
+	"github.com/Hinge/grpc-go/internal/syscall"
 )
 
 var (

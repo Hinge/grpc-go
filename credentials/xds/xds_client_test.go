@@ -32,15 +32,15 @@ import (
 	"time"
 	"unsafe"
 
-	"google.golang.org/grpc/credentials"
-	"google.golang.org/grpc/credentials/tls/certprovider"
-	icredentials "google.golang.org/grpc/internal/credentials"
-	xdsinternal "google.golang.org/grpc/internal/credentials/xds"
-	"google.golang.org/grpc/internal/grpctest"
-	"google.golang.org/grpc/internal/testutils"
-	"google.golang.org/grpc/internal/xds/matcher"
-	"google.golang.org/grpc/resolver"
-	"google.golang.org/grpc/testdata"
+	"github.com/Hinge/grpc-go/credentials"
+	"github.com/Hinge/grpc-go/credentials/tls/certprovider"
+	icredentials "github.com/Hinge/grpc-go/internal/credentials"
+	xdsinternal "github.com/Hinge/grpc-go/internal/credentials/xds"
+	"github.com/Hinge/grpc-go/internal/grpctest"
+	"github.com/Hinge/grpc-go/internal/testutils"
+	"github.com/Hinge/grpc-go/internal/xds/matcher"
+	"github.com/Hinge/grpc-go/resolver"
+	"github.com/Hinge/grpc-go/testdata"
 )
 
 const (

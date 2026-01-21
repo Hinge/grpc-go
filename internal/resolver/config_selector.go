@@ -23,9 +23,9 @@ import (
 	"context"
 	"sync"
 
-	"google.golang.org/grpc/internal/serviceconfig"
-	"google.golang.org/grpc/metadata"
-	"google.golang.org/grpc/resolver"
+	"github.com/Hinge/grpc-go/internal/serviceconfig"
+	"github.com/Hinge/grpc-go/metadata"
+	"github.com/Hinge/grpc-go/resolver"
 )
 
 // ConfigSelector controls what configuration to use for every RPC.

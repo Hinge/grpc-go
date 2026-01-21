@@ -24,10 +24,10 @@ import (
 	"sync"
 	"testing"
 
-	"google.golang.org/grpc/balancer"
-	"google.golang.org/grpc/credentials/insecure"
-	"google.golang.org/grpc/internal/balancer/stub"
-	"google.golang.org/grpc/internal/grpcsync"
+	"github.com/Hinge/grpc-go/balancer"
+	"github.com/Hinge/grpc-go/credentials/insecure"
+	"github.com/Hinge/grpc-go/internal/balancer/stub"
+	"github.com/Hinge/grpc-go/internal/grpcsync"
 )
 
 // TestBalancer_StateListenerBeforeConnect tries to stimulate a race between

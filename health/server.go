@@ -24,10 +24,10 @@ import (
 	"context"
 	"sync"
 
-	"google.golang.org/grpc/codes"
-	healthgrpc "google.golang.org/grpc/health/grpc_health_v1"
-	healthpb "google.golang.org/grpc/health/grpc_health_v1"
-	"google.golang.org/grpc/status"
+	"github.com/Hinge/grpc-go/codes"
+	healthgrpc "github.com/Hinge/grpc-go/health/grpc_health_v1"
+	healthpb "github.com/Hinge/grpc-go/health/grpc_health_v1"
+	"github.com/Hinge/grpc-go/status"
 )
 
 // Server implements `service Health`.
