@@ -1,4 +1,4 @@
-module google.golang.org/grpc
+module github.com/Hinge/grpc-go
 
 go 1.21
 
